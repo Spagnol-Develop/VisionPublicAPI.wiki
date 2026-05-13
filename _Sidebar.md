@@ -1,3 +1,3 @@
-- [Home](https://github.com/Spagnol-Direzione/VisionPublicAPI/wiki)
-  - [SDK](https://github.com/Spagnol-Direzione/VisionPublicAPI/wiki/SDK)
-  - [API References](https://github.com/Spagnol-Direzione/VisionPublicAPI/wiki/API-References)
+- [# Home](https://github.com/Spagnol-Direzione/VisionPublicAPI/wiki)
+  - [## SDK](https://github.com/Spagnol-Direzione/VisionPublicAPI/wiki/SDK)
+  - [## API References](https://github.com/Spagnol-Direzione/VisionPublicAPI/wiki/API-References)
