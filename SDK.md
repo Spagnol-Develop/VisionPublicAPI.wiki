@@ -1,4 +1,4 @@
-# SDK Integration Guide (`company.api.sdk`)
+# SDK Integration Guide (`Spagnol.Api.Sdk`)
 
 This page provides a detailed guide on how to install, configure, and utilize the official **`Spagnol.Api.Sdk`** NuGet package to interact with both Real-Time and Historical data services.
 
