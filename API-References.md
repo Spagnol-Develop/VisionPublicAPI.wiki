@@ -6,10 +6,10 @@ This page provides the schema definitions for the Data Transfer Objects (DTOs) r
 
 ## 1. Real-Time Data DTOs
 
-### `LiveSnapshot`
-* **Mapped REST Endpoint:** `GET /v1/realtime/snapshot`
-* **SDK Method:** `IRealTimeService.GetSnapshotAsync`
-Returned by `IRealTimeService.GetSnapshotAsync`. Represents the latest market or telemetry state for a specific asset or sensor.
+### `Real time`
+* **Mapped REST Endpoint:** `POST /v1/realtime/`
+* **SDK Method:** `RealTimeService.GetDataAsync`
+Returned by `RealTimeService.GetDataAsync`. Represents the latest telemetry state for a specific sensor.
 
 #### Request body
 ```json
@@ -34,7 +34,32 @@ Returned by `IRealTimeService.GetSnapshotAsync`. Represents the latest market or
     }
 ]
 ```
+#### Element response polymorphism mapping
+| controlType | WidgetElementTypesDTO | Notes |
+| :--- | :--- | :--- |
+| 0 | Unknown | This value can be found in responses when the request controlType does not exist. |
+| 1 | IrrigationProgram |  |
+| 2 | IrrigationValve |  |
+| 3 | DosingUnit |  |
+| 4 | IrrigationLine |  |
+| 5 | WeatherStation |  |
+| 6 | ClimateZone |  |
+| 7 | Vent |  |
+| 8 | Fan |  |
+| 9 | Screen |  |
+| 10 | Cooling |  |
+| 11 | ClimateBox |  |
 
+#### Control response polymorphism mapping
+| controlType | WidgetControlTypesDTO| Notes |
+| :--- | :--- | :--- |
+| 0 | Unknown | This value can be found in responses when the request controlType does not exist. |
+| 1 | IrrigationProgram |  |
+
+The API evaluates the controlType integer and returns a specific object schema.
+
+#### Element polymorphic response DTOs
+Variant 0(Unknown)
 ```json
 {
   
