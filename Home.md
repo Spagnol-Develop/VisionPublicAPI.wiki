@@ -190,6 +190,174 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
+#### `GET /v1/historical/{serialNumber}/irrigation-program/summary`
+* **Query Parameters:**
+    * `serial_number` (int, required): The serial number of the device.
+    * `start_date` (string, required): ISO 8601 start date.
+    * `end_date` (string, required): ISO 8601 end date.
+* **Success Response (200 OK):**
+    ```json
+{
+    "isValid": true,
+    "value": {
+        "columnsUnitOfMeasurements": {
+            "TotalDuration": "m",
+            "TotalQuantity": "m³",
+            "TotalQuantityPerPlant": "ml/plant",
+            "TotalQuantityPerArea": "lt/m²",
+            "AverageProgrammedEC": "mS",
+            "AverageCalculatedEC": "mS",
+            "AverageMeasuredEC": "mS",
+            "AverageProgrammedPH": "pH",
+            "AverageCalculatedPH": "pH",
+            "AverageMeasuredPH": "pH",
+            "TotalFertilizer1": "lt",
+            "TotalFertilizer2": "lt",
+            "TotalFertilizer3": "lt",
+            "TotalFertilizer4": "lt",
+            "TotalFertilizer5": "lt",
+            "TotalFertilizer6": "lt",
+            "TotalFertilizer7": "lt",
+            "TotalFertilizer8": "lt",
+            "TotalAcid1": "lt",
+            "TotalAcid2": "lt"
+        },
+        "data": [
+            {
+                "date": "2000-01-01T00:00:00",
+                "programNumber": 1,
+                "programName": "PROGRAM_NAME",
+                "irrigatedCounter": 1,
+                "totalDuration": 1.0,
+                "totalQuantity": 1.0,
+                "totalQuantityPerPlant": 1.0,
+                "totalQuantityPerArea": 1.0,
+                "averageProgrammedEC": 1.0,
+                "averageCalculatedEC": 1.0,
+                "averageMeasuredEC": 1.0,
+                "averageProgrammedPH": 1.0,
+                "averageCalculatedPH": 1.0,
+                "averageMeasuredPH": 1.0,
+                "totalFertilizer1": 1.0,
+                "totalFertilizer2": 1.0,
+                "totalFertilizer3": 1.0,
+                "totalFertilizer4": 1.0,
+                "totalFertilizer5": 1.0,
+                "totalFertilizer6": 1.0,
+                "totalFertilizer7": 1.0,
+                "totalFertilizer8": 1.0,
+                "totalAcid1": 0,
+                "totalAcid2": 0
+            }
+        ]
+    },
+    "infos": [],
+    "warnings": [],
+    "errors": []
+}
+    ```
+
+#### `GET /v1/historical/{serialNumber}/weather-station/summary`
+* **Query Parameters:**
+    * `serial_number` (int, required): The serial number of the device.
+    * `start_date` (string, required): ISO 8601 start date.
+    * `end_date` (string, required): ISO 8601 end date.
+* **Success Response (200 OK):**
+    ```json
+{
+    "isValid": true,
+    "value": {
+        "columnsUnitOfMeasurements": {
+            "RainQuantity": "mm",
+            "GlobalRadiationComulation": "J/cm²",
+            "MinimumTemperature": "°C",
+            "MaximumTemperature": "°C",
+            "Average24HourTemperature": "°C",
+            "AverageDayTemperature": "°C",
+            "AverageNightTemperature": "°C",
+            "MinimumRelativeHumidity": "%",
+            "MaximumRelativeHumidity": "%",
+            "Average24HourRelativeHumidity": "%",
+            "AverageDayRelativeHumidity": "%",
+            "AverageNightRelativeHumidity": "%",
+            "PARRadiationCumulation": "mol/m²"
+        },
+        "data": [
+            {
+                "date": "2000-01-01T00:00:00",
+                "rainQuantity": 1.0,
+                "globalRadiationComulation": 1.0,
+                "minimumTemperature": 1.0,
+                "maximumTemperature": 1.0,
+                "average24HourTemperature": 1.0,
+                "averageDayTemperature": 1.0,
+                "averageNightTemperature": 1.0,
+                "minimumRelativeHumidity": 1.0,
+                "maximumRelativeHumidity": 1.0,
+                "average24HourRelativeHumidity": 1.0,
+                "averageDayRelativeHumidity": 1.0,
+                "averageNightRelativeHumidity": 1.0,
+                "parRadiationCumulation": 1.0
+            }
+        ]
+    },
+    "infos": [],
+    "warnings": [],
+    "errors": []
+}
+    ```
+
+#### `GET /v1/historical/{serialNumber}/climate-zone/summary`
+* **Query Parameters:**
+    * `serial_number` (int, required): The serial number of the device.
+    * `start_date` (string, required): ISO 8601 start date.
+    * `end_date` (string, required): ISO 8601 end date.
+* **Success Response (200 OK):**
+    ```json
+{
+    "isValid": true,
+    "value": {
+        "columnsUnitOfMeasurements": {
+            "MaximumTemperature": "°C",
+            "MinimumTemperature": "°C",
+            "Average24HoursTemperature": "°C",
+            "AverageNightTemperature": "°C",
+            "AverageDayTemperature": "°C",
+            "MaximumRelativeHumidity": "%",
+            "MinimumRelativeHumidity": "%",
+            "MaximumDeficitHumidity": "g/Kg",
+            "MinimumDeficitHumidity": "g/Kg",
+            "Average24HoursRelativeHumidity": "%",
+            "AverageNightRelativeHumidity": "%",
+            "AverageDayRelativeHumidity": "%"
+        },
+        "data": [
+            {
+                "date": "2025-01-01T00:00:00",
+                "climateZoneNumber": 0,
+                "maximumTemperature": 1.0,
+                "minimumTemperature": 1.0,
+                "average24HoursTemperature": 1.0,
+                "averageDayTemperature": 1.0,
+                "averageNightTemperature": 1.0,
+                "maximumRelativeHumidity": 1.0,
+                "minimumRelativeHumidity": 1.0,
+                "average24HoursRelativeHumidity": 1.0,
+                "averageDayRelativeHumidity": 1.0,
+                "averageNightRelativeHumidity": 1.0,
+                "maximumDeficitHumidity": 1.0,
+                "minimumDeficitHumidity": 1.0,
+                "globalRadiationCumulation": null,
+                "parRadiationCumulation": null
+            }
+        ]
+    },
+    "infos": [],
+    "warnings": [],
+    "errors": []
+}
+    ```
+
 ---
 
 ## 4. Error Handling
