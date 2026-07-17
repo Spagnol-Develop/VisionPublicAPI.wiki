@@ -42,7 +42,7 @@ These endpoints query massive distributed cold-storage archives, allowing users 
 
 ## 3. Endpoints Reference
 
-*Note: Base URLs are omitted for security and environment abstraction. If you are not using the `company.api.sdk` NuGet package, please prepend your environment gateway address provided in your developer console.*
+*Note: Base URLs are omitted for security and environment abstraction. If you are not using the `Spagnol.Api.Sdk` NuGet package, please prepend your environment gateway address provided in your developer console.*
 
 ### 3.1 Real-Time Endpoints
 
