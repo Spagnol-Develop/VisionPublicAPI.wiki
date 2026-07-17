@@ -197,7 +197,7 @@ Fetches historical records bounded by a strict time range.
     * `end_date` (string, required): ISO 8601 end date.
 * **Success Response (200 OK):**
     ```json
-{
+    {
     "isValid": true,
     "value": {
         "columnsUnitOfMeasurements": {
@@ -254,7 +254,7 @@ Fetches historical records bounded by a strict time range.
     "infos": [],
     "warnings": [],
     "errors": []
-}
+    }
     ```
 
 #### `GET /v1/historical/{serialNumber}/weather-station/summary`
@@ -264,7 +264,7 @@ Fetches historical records bounded by a strict time range.
     * `end_date` (string, required): ISO 8601 end date.
 * **Success Response (200 OK):**
     ```json
-{
+    {
     "isValid": true,
     "value": {
         "columnsUnitOfMeasurements": {
@@ -304,7 +304,7 @@ Fetches historical records bounded by a strict time range.
     "infos": [],
     "warnings": [],
     "errors": []
-}
+    }
     ```
 
 #### `GET /v1/historical/{serialNumber}/climate-zone/summary`
@@ -314,7 +314,7 @@ Fetches historical records bounded by a strict time range.
     * `end_date` (string, required): ISO 8601 end date.
 * **Success Response (200 OK):**
     ```json
-{
+    {
     "isValid": true,
     "value": {
         "columnsUnitOfMeasurements": {
@@ -355,7 +355,7 @@ Fetches historical records bounded by a strict time range.
     "infos": [],
     "warnings": [],
     "errors": []
-}
+    }
     ```
 
 ---
