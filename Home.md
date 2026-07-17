@@ -428,6 +428,85 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
+#### `GET /v1/historical/{serialNumber}/irrigation-valve/list`
+* **Query Parameters:**
+    * `serial_number` (int, required): The serial number of the device.
+    * `start_date` (string, required): ISO 8601 start date.
+    * `end_date` (string, required): ISO 8601 end date.
+* **Success Response (200 OK):**
+    ```json
+    {
+    "isValid": true,
+    "value": {
+        "columnsUnitOfMeasurements": {
+            "DailyRadiationCumulation": "J/cm²",
+            "Duration": "m",
+            "Quantity": "ft³",
+            "QuantityPerPlant": "fl.oz/plant",
+            "QuantityPerArea": "gal/ft²",
+            "AverageEC": "mS",
+            "AveragePH": "pH"
+        },
+        "data": [
+            {
+                "startDateTime": "2025-01-02T00:00:11",
+                "endDateTime": "2025-01-02T00:04:12",
+                "valveNumber": 32,
+                "valveName": "Nursery Rack 3",
+                "programNumber": 43,
+                "dailyRadiationCumulation": 0,
+                "duration": 4.017000198364258,
+                "quantity": 0,
+                "quantityPerPlant": 0,
+                "quantityPerArea": 0,
+                "averageEC": 0,
+                "averagePH": 0
+            }
+        ],
+    "infos": [],
+    "warnings": [],
+    "errors": []
+    }
+    ```
+
+#### `GET /v1/historical/{serialNumber}/irrigation-valve/list`
+* **Query Parameters:**
+    * `serial_number` (int, required): The serial number of the device.
+    * `start_date` (string, required): ISO 8601 start date.
+    * `end_date` (string, required): ISO 8601 end date.
+* **Success Response (200 OK):**
+    ```json
+    {
+    "isValid": true,
+    "value": {
+        "columnsUnitOfMeasurements": {
+            "TotalDuration": "m",
+            "TotalQuantity": "ft³",
+            "TotalQuantityPerPlant": "fl.oz/plant",
+            "TotalQuantityPerArea": "gal/ft²",
+            "AverageEC": "mS",
+            "AveragePH": "pH"
+        },
+        "data": [
+            {
+                "date": "2000-01-01T00:00:00",
+                "valve": 1,
+                "valveName": "string",
+                "irrigatedCounter": 0,
+                "totalDuration": 1.0,
+                "totalQuantity": 1.0,
+                "totalQuantityPerPlant": 1.0,
+                "totalQuantityPerArea": 1.0,
+                "averageEC": 1.0,
+                "averagePH": 1.0
+            }
+        ]
+    },
+    "infos": [],
+    "warnings": [],
+    "errors": []
+    }
+    ```
 
 
 ---
