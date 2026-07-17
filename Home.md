@@ -358,6 +358,78 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
+#### `GET /v1/historical/{serialNumber}/scale-station/list`
+* **Query Parameters:**
+    * `serial_number` (int, required): The serial number of the device.
+    * `start_date` (string, required): ISO 8601 start date.
+    * `end_date` (string, required): ISO 8601 end date.
+* **Success Response (200 OK):**
+    ```json
+    {
+    "isValid": true,
+    "value": {
+        "columnsUnitOfMeasurements": {
+            "TotalValveOpeningTime": "min",
+            "IrrigationQuantity": "ft³",
+            "RealDrainage": "%",
+            "IrrigationQuantiyPerPlant": "lb",
+            "WeightAtValveStartOpening": "lb",
+            "WeightAtDrainageStartPhase": "lb"
+        },
+        "data": [
+            {
+                "requestDateTime": "2000-01-01T00:00:00",
+                "startDateTime": "2000-01-01T00:00:00",
+                "scaleStationNumber": 0,
+                "totalValveOpeningTime": 1.0,
+                "irrigationQuantity": 1.0,
+                "realDrainage": 1.0,
+                "irrigationQuantiyPerPlant": 1.0,
+                "weightAtValveStartOpening": 1.0,
+                "weightAtDrainageStartPhase": 1.0
+            }
+        ]
+    },
+    "infos": [],
+    "warnings": [],
+    "errors": []
+    }
+    ```
+
+#### `GET /v1/historical/{serialNumber}/scale-station/summary`
+* **Query Parameters:**
+    * `serial_number` (int, required): The serial number of the device.
+    * `start_date` (string, required): ISO 8601 start date.
+    * `end_date` (string, required): ISO 8601 end date.
+* **Success Response (200 OK):**
+    ```json
+    {
+    "isValid": true,
+    "value": {
+        "columnsUnitOfMeasurements": {
+            "TotalValveOperingTime": "min",
+            "TotalIrrigationQuantity": "ft³",
+            "TotalIrrigationQuantityPerPlant": "lb"
+        },
+        "data": [
+            {
+                "date": "2000-01-01T00:00:00",
+                "scaleStationNumber": 1,
+                "irrigatedCounter": 1,
+                "totalValveOperingTime": 1.0,
+                "totalIrrigationQuantity": 1.0,
+                "totalIrrigationQuantityPerPlant": 1.0
+            }
+        ]
+    },
+    "infos": [],
+    "warnings": [],
+    "errors": []
+    }
+    ```
+
+
+
 ---
 
 ## 4. Error Handling
