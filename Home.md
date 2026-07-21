@@ -123,7 +123,7 @@ Retrieves the most recent data point for a specified identifier.
 
 ### 3.2 Historical Endpoints
 
-#### `GET /v1/historical/{serialNumber}/irrigation-program/list`
+#### `GET /historical/{serialNumber}/irrigation-program/list`
 Fetches historical records bounded by a strict time range.
 
 * **Query Parameters:**
@@ -190,7 +190,7 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
-#### `GET /v1/historical/{serialNumber}/irrigation-program/summary`
+#### `GET /historical/{serialNumber}/irrigation-program/summary`
 * **Query Parameters:**
     * `serial_number` (int, required): The serial number of the device.
     * `start_date` (string, required): ISO 8601 start date.
@@ -257,7 +257,7 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
-#### `GET /v1/historical/{serialNumber}/weather-station/summary`
+#### `GET /historical/{serialNumber}/weather-station/summary`
 * **Query Parameters:**
     * `serial_number` (int, required): The serial number of the device.
     * `start_date` (string, required): ISO 8601 start date.
@@ -307,7 +307,7 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
-#### `GET /v1/historical/{serialNumber}/climate-zone/summary`
+#### `GET /historical/{serialNumber}/climate-zone/summary`
 * **Query Parameters:**
     * `serial_number` (int, required): The serial number of the device.
     * `start_date` (string, required): ISO 8601 start date.
@@ -358,7 +358,7 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
-#### `GET /v1/historical/{serialNumber}/scale-station/list`
+#### `GET /historical/{serialNumber}/scale-station/list`
 * **Query Parameters:**
     * `serial_number` (int, required): The serial number of the device.
     * `start_date` (string, required): ISO 8601 start date.
@@ -396,7 +396,7 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
-#### `GET /v1/historical/{serialNumber}/scale-station/summary`
+#### `GET /historical/{serialNumber}/scale-station/summary`
 * **Query Parameters:**
     * `serial_number` (int, required): The serial number of the device.
     * `start_date` (string, required): ISO 8601 start date.
@@ -428,7 +428,7 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
-#### `GET /v1/historical/{serialNumber}/irrigation-valve/list`
+#### `GET /historical/{serialNumber}/irrigation-valve/list`
 * **Query Parameters:**
     * `serial_number` (int, required): The serial number of the device.
     * `start_date` (string, required): ISO 8601 start date.
@@ -469,7 +469,7 @@ Fetches historical records bounded by a strict time range.
     }
     ```
 
-#### `GET /v1/historical/{serialNumber}/irrigation-valve/list`
+#### `GET /historical/{serialNumber}/irrigation-valve/list`
 * **Query Parameters:**
     * `serial_number` (int, required): The serial number of the device.
     * `start_date` (string, required): ISO 8601 start date.
