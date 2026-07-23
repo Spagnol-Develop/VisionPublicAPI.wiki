@@ -267,7 +267,17 @@ Variant 6(ClimateZone)
 Variant 7(Vent)
 ```json
 {
-"ControlType":7,"State":null,"MinmumPosition":null,"MaximumPosition":null,"RealPosition":null,"CalculatedPosition":null,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
+"ControlType":7,
+"State":null,
+"MinmumPosition":null,
+"MaximumPosition":null,
+"RealPosition":null,
+"CalculatedPosition":null,
+"Category":2,
+"ElementNumber":0,
+"Title":null,
+"AnyPriorityNotification":false,
+"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
 ```
 Variant 8(Fan)
 ```json
