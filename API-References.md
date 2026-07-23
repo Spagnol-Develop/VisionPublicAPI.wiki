@@ -58,12 +58,64 @@ Returned by `RealTimeService.GetDataAsync`. Represents the latest telemetry stat
 
 The API evaluates the controlType integer and returns a specific object schema.
 
+#### Control polymorphic response DTOs
+Variant 0(Unknown)
+```json
+{
+    "ControlType":0,
+    "Category":1,
+    "ReadResult":0,
+    "SerialNumber":0
+}
+```
+Variant 1(IrrigationProgram)
+```json
+{
+    "ControlType":1,
+    "IsAutomatic":false,
+    "AnyProgramInProgress":false,
+    "AnyProgWaiting":false,
+    "IsInManualMode":false,
+    "Category":1,
+    "ReadResult":0,
+    "SerialNumber":0
+}
+```
+
 #### Element polymorphic response DTOs
 Variant 0(Unknown)
 ```json
 {
-  
+    "ControlType":0,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
 }
+```
+Variant 1(IrrigationProgram)
+```json
+{
+"ControlType":1,
+"State":0,
+"StateText":null,
+"IsRunningIconVisible":false,
+"IsWaitIconVisible":false,
+"IsManualIconVisible":false,
+"IsAutomaticIconVisible":false,
+"IsSuspendedIconVisible":false,
+"Progression":null,
+"IsTimeCommandActive":false,
+"IsTimerCommandActive":false,
+"IsTemperatureHumidityActive":false,
+"IsAntiFreezeCommandActive":false,
+"IsWeightCommandActive":false,"IsSubstrateSensorCommandActive":false,"IsTankFillCommandActive":false,"IsRadiationAccumulationCommandActive":false,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
+IrrigationLineElementDTO - {"ControlType":4,"State":null,"Pump1State":false,"Pump2State":false,"Pump3State":false,"Pump4State":false,"DischargeValve":false,"TargetPressure":null,"RealPressure":null,"IsRunning":false,"Flow_Liter_per_minute":null,"Flow_M3H":null,"TodayTime":null,"TodayQuantity":null,"EC":null,"PH":null,"Temperature":null,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
 ```
 
 ## 2. Historical Data DTOs
