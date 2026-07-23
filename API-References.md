@@ -101,22 +101,78 @@ Variant 0(Unknown)
 Variant 1(IrrigationProgram)
 ```json
 {
-"ControlType":1,
-"State":0,
-"StateText":null,
-"IsRunningIconVisible":false,
-"IsWaitIconVisible":false,
-"IsManualIconVisible":false,
-"IsAutomaticIconVisible":false,
-"IsSuspendedIconVisible":false,
-"Progression":null,
-"IsTimeCommandActive":false,
-"IsTimerCommandActive":false,
-"IsTemperatureHumidityActive":false,
-"IsAntiFreezeCommandActive":false,
-"IsWeightCommandActive":false,"IsSubstrateSensorCommandActive":false,"IsTankFillCommandActive":false,"IsRadiationAccumulationCommandActive":false,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
-IrrigationLineElementDTO - {"ControlType":4,"State":null,"Pump1State":false,"Pump2State":false,"Pump3State":false,"Pump4State":false,"DischargeValve":false,"TargetPressure":null,"RealPressure":null,"IsRunning":false,"Flow_Liter_per_minute":null,"Flow_M3H":null,"TodayTime":null,"TodayQuantity":null,"EC":null,"PH":null,"Temperature":null,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
+    "ControlType":1,
+    "State":0,
+    "StateText":null,
+    "IsRunningIconVisible":false,
+    "IsWaitIconVisible":false,
+    "IsManualIconVisible":false,
+    "IsAutomaticIconVisible":false,
+    "IsSuspendedIconVisible":false,
+    "Progression":null,
+    "IsTimeCommandActive":false,
+    "IsTimerCommandActive":false,
+    "IsTemperatureHumidityActive":false,
+    "IsAntiFreezeCommandActive":false,
+    "IsWeightCommandActive":false,
+    "IsSubstrateSensorCommandActive":false,
+    "IsTankFillCommandActive":false,
+    "IsRadiationAccumulationCommandActive":false,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
+Variant 2(IrrigationValve)
+```json
+{
+    "ControlType":2,
+    "GeneralState":0,
+    "State":null,
+    "Progression": {
+        "Value":0,
+        "MU":null,
+        "TextValue":null
+    },
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
+```
+Variant 3(DosingUnit)
+```json
+```
+Variant 4(IrrigationLine)
+```json
+{
+"ControlType":4,
+"State":null,
+"Pump1State":false,
+"Pump2State":false,
+"Pump3State":false,
+"Pump4State":false,
+"DischargeValve":false,
+"TargetPressure":null,
+"RealPressure":null,
+"IsRunning":false,
+"Flow_Liter_per_minute":null,"Flow_M3H":null,"TodayTime":null,"TodayQuantity":null,"EC":null,"PH":null,"Temperature":null,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
+```
+Variant 5(WeatherStation)
+```json
+```
+
 
 ## 2. Historical Data DTOs
 
