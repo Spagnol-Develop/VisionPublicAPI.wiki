@@ -281,19 +281,85 @@ Variant 7(Vent)
 ```
 Variant 8(Fan)
 ```json
-
+{
+    "ControlType":8,
+    "State":null,
+    "IsFanActive":false,
+    "FanSpeed":null,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
 Variant 9(Screen)
 ```json
-
+{
+    "ControlType":9,
+    "State":null,
+    "MinimumPosition":null,
+    "MaximumPosition":null,
+    "RealPosition":null,
+    "CalculatedPosition":null,
+    "IsGapInProgress":false,
+    "IsInSnowProtectionMode":false,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
 Variant 10(Cooling)
 ```json
-
+{
+    "ControlType":10,
+    "State":null,
+    "FanStep1":false,
+    "FanStep2":false,
+    "FanStep3":false,
+    "IsPumpActive":false,
+    "FanCalculatedRequest":null,
+    "ShutterRealPosition":null,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
 Variant 11(ClimateBox)
 ```json
-
+{
+    "ControlType":11,
+    "Temperature":null,
+    "RelativeHumidity":null,
+    "DeficitHumidity":null,
+    "AbsoluteHumidity":null,
+    "CO2":null,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
 
 ## 2. Historical Data DTOs
