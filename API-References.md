@@ -210,21 +210,41 @@ Variant 4(IrrigationLine)
 Variant 5(WeatherStation)
 ```json
 {
-"ControlType":5,
-"CO2":null,
-"Temperature":null,
-"RelativeHumidity":null,
-"DeficitHumidity":null,
-"AbsoluteHumidity":null,
-"GlobalRadiationValue":null,
-"GlobalRadiationCumulation":null,
-"PARRadiationValue":null,
-"PARRadiationCumulation":null,
-"RainPresence":null,"RainQuantity":null,"WindSpeed":null,"WindDirectionName":null,"WindDirectionValue":null,"IsSnowProtectionActive":null,"IsFrostProtectionActive":null,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
+    "ControlType":5,
+    "CO2":null,
+    "Temperature":null,
+    "RelativeHumidity":null,
+    "DeficitHumidity":null,
+    "AbsoluteHumidity":null,
+    "GlobalRadiationValue":null,
+    "GlobalRadiationCumulation":null,
+    "PARRadiationValue":null,
+    "PARRadiationCumulation":null,
+    "RainPresence":null,
+    "RainQuantity":null,
+    "WindSpeed":null,
+    "WindDirectionName":null,
+    "WindDirectionValue":null,
+    "IsSnowProtectionActive":null,
+    "IsFrostProtectionActive":null,
+    "Category":2,"ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
 Variant 6(ClimateZone)
 ```json
-
+{
+"ControlType":6,
+"Temperature":null,
+"TemperatureAlarmMinValue":null,
+"TemperatureAlarmMaxValue":null,
+"CalculatedVentilationTemperature":null,"CalculatedHeatingTemperature":null,"Period":null,"CO2":null,"RelativeHumidity":null,"DeficitHumidity":null,"AbsoluteHumidity":null,"RelativeHumidityAlarmMinValue":null,"RelativeHumidityAlarmMaxValue":null,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
 ```
 Variant 7(Vent)
 ```json
