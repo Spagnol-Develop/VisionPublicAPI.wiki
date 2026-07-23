@@ -153,29 +153,50 @@ Variant 2(IrrigationValve)
 ```
 Variant 3(DosingUnit)
 ```json
+{
+"ControlType":3,
+"State":null,
+"IrrigationProgramNumber":0,
+"IsInProgress":false,
+"Progress":null,
+"Flow_liter_per_minute":null,
+"Flow_cubic_meter_per_hour":null,
+"EC":null,
+"ECDosing":null,
+"PH":null,
+"PHDosing":null,
+"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
 ```
 Variant 4(IrrigationLine)
 ```json
 {
-"ControlType":4,
-"State":null,
-"Pump1State":false,
-"Pump2State":false,
-"Pump3State":false,
-"Pump4State":false,
-"DischargeValve":false,
-"TargetPressure":null,
-"RealPressure":null,
-"IsRunning":false,
-"Flow_Liter_per_minute":null,
-"Flow_M3H":null,
-"TodayTime":null,
-"TodayQuantity":null,
-"EC":null,
-"PH":null,
-"Temperature":null,
-"Category":2,
-"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
+    "ControlType":4,
+    "State":null,
+    "Pump1State":false,
+    "Pump2State":false,
+    "Pump3State":false,
+    "Pump4State":false,
+    "DischargeValve":false,
+    "TargetPressure":null,
+    "RealPressure":null,
+    "IsRunning":false,
+    "Flow_Liter_per_minute":null,
+    "Flow_M3H":null,
+    "TodayTime":null,
+    "TodayQuantity":null,
+    "EC":null,
+    "PH":null,
+    "Temperature":null,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
 Variant 5(WeatherStation)
 ```json
