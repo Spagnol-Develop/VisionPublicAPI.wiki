@@ -154,18 +154,27 @@ Variant 2(IrrigationValve)
 Variant 3(DosingUnit)
 ```json
 {
-"ControlType":3,
-"State":null,
-"IrrigationProgramNumber":0,
-"IsInProgress":false,
-"Progress":null,
-"Flow_liter_per_minute":null,
-"Flow_cubic_meter_per_hour":null,
-"EC":null,
-"ECDosing":null,
-"PH":null,
-"PHDosing":null,
-"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
+    "ControlType":3,
+    "State":null,
+    "IrrigationProgramNumber":0,
+    "IsInProgress":false,
+    "Progress":null,
+    "Flow_liter_per_minute":null,
+    "Flow_cubic_meter_per_hour":null,
+    "EC":null,
+    "ECDosing":null,
+    "PH":null,
+    "PHDosing":null,
+    "Category":2,
+    "ElementNumber":0,
+    "Title":null,
+    "AnyPriorityNotification":false,
+    "AnyAlarmNotification":false,
+    "AnyNormalNotification":false,
+    "IsManual":false,
+    "ReadResult":0,
+    "SerialNumber":0
+}
 ```
 Variant 4(IrrigationLine)
 ```json
@@ -200,8 +209,43 @@ Variant 4(IrrigationLine)
 ```
 Variant 5(WeatherStation)
 ```json
+{
+"ControlType":5,
+"CO2":null,
+"Temperature":null,
+"RelativeHumidity":null,
+"DeficitHumidity":null,
+"AbsoluteHumidity":null,
+"GlobalRadiationValue":null,
+"GlobalRadiationCumulation":null,
+"PARRadiationValue":null,
+"PARRadiationCumulation":null,
+"RainPresence":null,"RainQuantity":null,"WindSpeed":null,"WindDirectionName":null,"WindDirectionValue":null,"IsSnowProtectionActive":null,"IsFrostProtectionActive":null,"Category":2,"ElementNumber":0,"Title":null,"AnyPriorityNotification":false,"AnyAlarmNotification":false,"AnyNormalNotification":false,"IsManual":false,"ReadResult":0,"SerialNumber":0}
 ```
+Variant 6(ClimateZone)
+```json
 
+```
+Variant 7(Vent)
+```json
+
+```
+Variant 8(Fan)
+```json
+
+```
+Variant 9(Screen)
+```json
+
+```
+Variant 10(Cooling)
+```json
+
+```
+Variant 11(ClimateBox)
+```json
+
+```
 
 ## 2. Historical Data DTOs
 
