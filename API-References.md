@@ -27,7 +27,7 @@ Returned by `RealTimeService.GetDataAsync`. Represents the latest telemetry stat
     {
         // Serial number of the device to request
         "serialNumber": 0,
-        // Value to specify the widget category to request(1: element, 2: control)
+        // Value to specify the widget category to request(1: control, 2: element)
         "category": 2,
         // Value to specify the widget type to request (see ControlTypesEnum for valid numbers)
         "controlType": 0,
