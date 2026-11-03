@@ -524,6 +524,18 @@ The API uses conventional HTTP response codes to indicate the success or failure
 | `429` | Too Many Requests | Rate limit exceeded (Check if `realTime` or `historical`). |
 | `500` | Internal Error | An issue occurred on our servers. |
 
+### 4.1 Real Time Service Response
+
+The response returned by the real-time service contains the `readResult` field, which indicates the status of the operation. This field can take one of the following 7 values:
+
+* `0`: **OK**
+* `1`: **Device not online**
+* `2`: **Invalid serial number**
+* `3`: **Invalid control number**
+* `4`: **Invalid element number**
+* `5`: **Supervision service not ready**
+* `6`: **API service not ready**
+
 ---
 
 ## 5. Best Practices & Optimization
